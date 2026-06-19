@@ -20,6 +20,7 @@ A simple Python To-Do List application that allows users to manage daily tasks.
 
 ```bash
 python todo.py
+````
 
 ## Author
 
